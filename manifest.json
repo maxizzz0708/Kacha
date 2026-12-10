@@ -1,0 +1,17 @@
+{
+  "name": "aespa · IVE Pack Opening",
+  "short_name": "Pack Opening",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060609",
+  "theme_color": "#060609",
+  "icons": [
+    {
+      "src": "assets/images/pack-aespa.png",
+      "sizes": "465x935",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
